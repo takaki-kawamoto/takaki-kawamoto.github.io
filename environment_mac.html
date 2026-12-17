@@ -1,88 +1,26 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <title>環境構築 - プログラミング</title>
-  <link rel="icon" href="images/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
-  <link rel="icon" type="image/png" href="favicon-16.png" sizes="16x16">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-
-  <link rel="stylesheet" href="style.css">
-
-  <style>
-    .image-container img {
-      cursor: zoom-in;
-    }
-
-    .image-lightbox {
-      display: none;
-      position: fixed;
-      z-index: 9999;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.85);
-      padding: 30px;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .image-lightbox.is-open {
-      display: flex;
-    }
-
-    .image-lightbox img {
-      max-width: 95vw;
-      max-height: 90vh;
-      width: auto;
-      height: auto;
-      object-fit: contain;
-      cursor: zoom-out;
-      box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
-    }
-
-    .image-lightbox-close {
-      position: absolute;
-      top: 15px;
-      right: 25px;
-      border: none;
-      background: transparent;
-      color: #fff;
-      font-size: 42px;
-      line-height: 1;
-      cursor: pointer;
-    }
-  </style>
-
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPN1RK7SLD"></script>
-<script>
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac の環境構築 | 岡山大学 Takaki KAWAMOTO</title>
+<link rel="icon" href="images/favicon.ico?v=blue-stack-1">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png?v=blue-stack-1">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png?v=blue-stack-1">
+<link rel="icon" type="image/svg+xml" sizes="any" href="images/favicon.svg?v=blue-stack-1">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png?v=blue-stack-1">
+<link rel="stylesheet" href="style.css"><script defer src="site.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPN1RK7SLD"></script><script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
   gtag('config', 'G-CPN1RK7SLD');
 </script>
-
-</head>
-<body>
-  <div class="site-container">
-    <header class="site-header">
-      <a href="index.html" class="site-title-link">
-        <div class="site-title">Takaki KAWAMOTO</div>
-      </a>
-    </header>
-
-    <nav class="sidebar-left">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="ja.html" class="active">ホーム</a></li>
-        <li><a href="teaching.html">担当科目</a></li>
-      </ul>
-    </nav>
-
-    <main>
-      <h1 id="env-title">環境構築 (2026.09.01 更新)</h1>
-
+<link rel="alternate" hreflang="en" href="environment_mac_en.html"><link rel="alternate" hreflang="ja" href="environment_mac.html"></head><body id="top"><a class="skip" href="#main">本文へ移動</a>
+<header><div class="wrap bar"><a class="brand" href="ja.html"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path fill="#1548c7" d="M1 11 18 1l17 10-17 10Z"/><path fill="#4d84ff" d="m1 18 5-3 12 7 12-7 5 3-17 10Z"/><path fill="#163171" d="m1 25 5-3 12 7 12-7 5 3-17 10Z"/></svg>Takaki KAWAMOTO</a>
+<nav id="nav" aria-label="メイン"><a href="ja.html">プロフィール</a><a href="teaching.html">担当科目</a></nav><div class="language"><a lang="en" hreflang="en" href="environment_mac_en.html">EN</a><span>/</span><a lang="ja" hreflang="ja" href="environment_mac.html" aria-current="true">日本語</a></div>
+<button class="menu" aria-label="メニュー" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div></header>
+<main id="main"><div class="banner"><svg class="voronoi" viewBox="0 0 960 320" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polygon points="26.2,27.3 -63.0,-329.6 -997.6,200.0 -726.7,298.4 -23.3,131.0" fill="#142338" stroke="#142338" stroke-width="1"/><polygon points="-23.3,131.0 -726.7,298.4 -41.3,664.9 59.8,232.0" fill="#142338" stroke="#142338" stroke-width="1"/><polygon points="26.2,27.3 163.8,80.4 158.2,188.0 59.8,232.0 -23.3,131.0" fill="#142338" stroke="#142338" stroke-width="1"/><polygon points="26.2,27.3 -63.0,-329.6 346.7,-779.5 337.0,-551.8 220.2,42.3 163.8,80.4" fill="#162942" stroke="#142338" stroke-width="1"/><polygon points="158.2,188.0 211.4,219.8 293.9,552.0 268.2,941.3 -41.3,664.9 59.8,232.0" fill="#15273d" stroke="#142338" stroke-width="1"/><polygon points="163.8,80.4 220.2,42.3 325.1,114.7 316.5,166.8 211.4,219.8 158.2,188.0" fill="#192e49" stroke="#142338" stroke-width="1"/><polygon points="220.2,42.3 325.1,114.7 408.3,64.8 337.0,-551.8" fill="#1b3455" stroke="#142338" stroke-width="1"/><polygon points="211.4,219.8 293.9,552.0 386.7,258.5 316.5,166.8" fill="#183351" stroke="#142338" stroke-width="1"/><polygon points="325.1,114.7 316.5,166.8 386.7,258.5 488.4,206.9 481.2,105.4 408.3,64.8" fill="#1b4060" stroke="#142338" stroke-width="1"/><polygon points="337.0,-551.8 346.7,-779.5 500.0,-1049.4 585.6,-894.9 595.4,-778.9 547.6,69.1 481.2,105.4 408.3,64.8" fill="#1e4869" stroke="#142338" stroke-width="1"/><polygon points="623.4,642.4 627.8,1080.1 500.0,1279.1 268.2,941.3 293.9,552.0 386.7,258.5 488.4,206.9 540.8,241.9" fill="#204568" stroke="#142338" stroke-width="1"/><polygon points="640.3,97.4 547.6,69.1 481.2,105.4 488.4,206.9 540.8,241.9 662.5,179.5" fill="#22548a" stroke="#142338" stroke-width="1"/><polygon points="723.3,-0.9 595.4,-778.9 547.6,69.1 640.3,97.4" fill="#246296" stroke="#142338" stroke-width="1"/><polygon points="662.5,179.5 540.8,241.9 623.4,642.4 715.6,212.3" fill="#215a76" stroke="#142338" stroke-width="1"/><polygon points="839.3,88.2 778.5,198.7 715.6,212.3 662.5,179.5 640.3,97.4 723.3,-0.9" fill="#226d84" stroke="#142338" stroke-width="1"/><polygon points="778.5,198.7 868.0,290.7 915.3,778.2 627.8,1080.1 623.4,642.4 715.6,212.3" fill="#24589a" stroke="#142338" stroke-width="1"/><polygon points="839.3,88.2 877.8,79.7 1113.8,-264.6 585.6,-894.9 595.4,-778.9 723.3,-0.9" fill="#267884" stroke="#142338" stroke-width="1"/><polygon points="839.3,88.2 877.8,79.7 978.3,183.0 868.0,290.7 778.5,198.7" fill="#236c9f" stroke="#142338" stroke-width="1"/><polygon points="877.8,79.7 1113.8,-264.6 1778.4,200.0 1643.3,267.8 978.3,183.0" fill="#318d98" stroke="#142338" stroke-width="1"/><polygon points="868.0,290.7 915.3,778.2 1643.3,267.8 978.3,183.0" fill="#3059ac" stroke="#142338" stroke-width="1"/><path d="M488.4 206.9L386.7 258.5" stroke="#b3e5ff" opacity="0.24" vector-effect="non-scaling-stroke" fill="none"/><path d="M488.4 206.9L540.8 241.9" stroke="#b3e5ff" opacity="0.29" vector-effect="non-scaling-stroke" fill="none"/><path d="M268.2 941.3L293.9 552.0" stroke="#b3e5ff" opacity="0.17" vector-effect="non-scaling-stroke" fill="none"/><path d="M627.8 1080.1L623.4 642.4" stroke="#b3e5ff" opacity="0.35" vector-effect="non-scaling-stroke" fill="none"/><path d="M293.9 552.0L386.7 258.5" stroke="#b3e5ff" opacity="0.21" vector-effect="non-scaling-stroke" fill="none"/><path d="M540.8 241.9L623.4 642.4" stroke="#b3e5ff" opacity="0.31" vector-effect="non-scaling-stroke" fill="none"/><path d="M1643.3 267.8L978.3 183.0" stroke="#b3e5ff" opacity="0.48" vector-effect="non-scaling-stroke" fill="none"/><path d="M915.3 778.2L868.0 290.7" stroke="#b3e5ff" opacity="0.48" vector-effect="non-scaling-stroke" fill="none"/><path d="M978.3 183.0L868.0 290.7" stroke="#b3e5ff" opacity="0.48" vector-effect="non-scaling-stroke" fill="none"/><path d="M1113.8 -264.6L877.8 79.7" stroke="#b3e5ff" opacity="0.48" vector-effect="non-scaling-stroke" fill="none"/><path d="M978.3 183.0L877.8 79.7" stroke="#b3e5ff" opacity="0.48" vector-effect="non-scaling-stroke" fill="none"/><path d="M715.6 212.3L662.5 179.5" stroke="#b3e5ff" opacity="0.38" vector-effect="non-scaling-stroke" fill="none"/><path d="M715.6 212.3L778.5 198.7" stroke="#b3e5ff" opacity="0.43" vector-effect="non-scaling-stroke" fill="none"/><path d="M778.5 198.7L839.3 88.2" stroke="#b3e5ff" opacity="0.46" vector-effect="non-scaling-stroke" fill="none"/><path d="M662.5 179.5L640.3 97.4" stroke="#b3e5ff" opacity="0.37" vector-effect="non-scaling-stroke" fill="none"/><path d="M640.3 97.4L723.3 -0.9" stroke="#b3e5ff" opacity="0.38" vector-effect="non-scaling-stroke" fill="none"/><path d="M723.3 -0.9L839.3 88.2" stroke="#b3e5ff" opacity="0.44" vector-effect="non-scaling-stroke" fill="none"/><path d="M540.8 241.9L662.5 179.5" stroke="#b3e5ff" opacity="0.34" vector-effect="non-scaling-stroke" fill="none"/><path d="M623.4 642.4L715.6 212.3" stroke="#b3e5ff" opacity="0.40" vector-effect="non-scaling-stroke" fill="none"/><path d="M868.0 290.7L778.5 198.7" stroke="#b3e5ff" opacity="0.47" vector-effect="non-scaling-stroke" fill="none"/><path d="M877.8 79.7L839.3 88.2" stroke="#b3e5ff" opacity="0.48" vector-effect="non-scaling-stroke" fill="none"/><path d="M547.6 69.1L640.3 97.4" stroke="#b3e5ff" opacity="0.33" vector-effect="non-scaling-stroke" fill="none"/><path d="M481.2 105.4L547.6 69.1" stroke="#b3e5ff" opacity="0.30" vector-effect="non-scaling-stroke" fill="none"/><path d="M481.2 105.4L488.4 206.9" stroke="#b3e5ff" opacity="0.27" vector-effect="non-scaling-stroke" fill="none"/><path d="M547.6 69.1L595.4 -778.9" stroke="#b3e5ff" opacity="0.31" vector-effect="non-scaling-stroke" fill="none"/><path d="M595.4 -778.9L723.3 -0.9" stroke="#b3e5ff" opacity="0.41" vector-effect="non-scaling-stroke" fill="none"/><path d="M585.6 -894.9L595.4 -778.9" stroke="#b3e5ff" opacity="0.37" vector-effect="non-scaling-stroke" fill="none"/><path d="M293.9 552.0L211.4 219.8" stroke="#b3e5ff" opacity="0.12" vector-effect="non-scaling-stroke" fill="none"/><path d="M386.7 258.5L316.5 166.8" stroke="#b3e5ff" opacity="0.19" vector-effect="non-scaling-stroke" fill="none"/><path d="M316.5 166.8L211.4 219.8" stroke="#b3e5ff" opacity="0.14" vector-effect="non-scaling-stroke" fill="none"/><path d="M408.3 64.8L325.1 114.7" stroke="#b3e5ff" opacity="0.20" vector-effect="non-scaling-stroke" fill="none"/><path d="M408.3 64.8L337.0 -551.8" stroke="#b3e5ff" opacity="0.22" vector-effect="non-scaling-stroke" fill="none"/><path d="M325.1 114.7L220.2 42.3" stroke="#b3e5ff" opacity="0.15" vector-effect="non-scaling-stroke" fill="none"/><path d="M337.0 -551.8L220.2 42.3" stroke="#b3e5ff" opacity="0.12" vector-effect="non-scaling-stroke" fill="none"/><path d="M481.2 105.4L408.3 64.8" stroke="#b3e5ff" opacity="0.25" vector-effect="non-scaling-stroke" fill="none"/><path d="M316.5 166.8L325.1 114.7" stroke="#b3e5ff" opacity="0.17" vector-effect="non-scaling-stroke" fill="none"/><path d="M346.7 -779.5L337.0 -551.8" stroke="#b3e5ff" opacity="0.17" vector-effect="non-scaling-stroke" fill="none"/><path d="M59.8 232.0L158.2 188.0" stroke="#b3e5ff" opacity="0.05" vector-effect="non-scaling-stroke" fill="none"/><path d="M59.8 232.0L-23.3 131.0" stroke="#b3e5ff" opacity="0.00" vector-effect="non-scaling-stroke" fill="none"/><path d="M158.2 188.0L163.8 80.4" stroke="#b3e5ff" opacity="0.08" vector-effect="non-scaling-stroke" fill="none"/><path d="M163.8 80.4L26.2 27.3" stroke="#b3e5ff" opacity="0.05" vector-effect="non-scaling-stroke" fill="none"/><path d="M-23.3 131.0L26.2 27.3" stroke="#b3e5ff" opacity="0.00" vector-effect="non-scaling-stroke" fill="none"/><path d="M-41.3 664.9L59.8 232.0" stroke="#b3e5ff" opacity="0.02" vector-effect="non-scaling-stroke" fill="none"/><path d="M211.4 219.8L158.2 188.0" stroke="#b3e5ff" opacity="0.10" vector-effect="non-scaling-stroke" fill="none"/><path d="M-726.7 298.4L-23.3 131.0" stroke="#b3e5ff" opacity="0.00" vector-effect="non-scaling-stroke" fill="none"/><path d="M220.2 42.3L163.8 80.4" stroke="#b3e5ff" opacity="0.10" vector-effect="non-scaling-stroke" fill="none"/><path d="M-63.0 -329.6L26.2 27.3" stroke="#b3e5ff" opacity="0.00" vector-effect="non-scaling-stroke" fill="none"/></svg><div class="wrap"><p class="eyebrow">Programming / Setup</p><h1 id="env-title">Mac の環境構築</h1><p>2026.09.01 更新</p></div></div><div class="wrap"><div class="crumb"><a href="teaching.html">担当科目</a>　/　<a href="programming.html">プログラミング</a>　/　Mac</div><div class="reading"><details open class="toc"><summary>このページの内容<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div><a href="#toc">目次</a><a href="#pre">準備知識</a><a href="#mac">コンパイラインストール</a><a href="#vscode">VS Code のインストール</a><a href="#vscode-ja">VS Code の日本語化</a><a href="#vscode-assist">VS Code のAI・Suggestion機能の無効化</a><a href="#first-program">動作確認</a></div></details>
+ <article>
       <p class="note-box">
       <strong class="course-code">このページは、Mac用の環境構築手順です。</strong><br>
       Windowsの方は<a href="environment_windows.html">こちらのページ</a>に遷移してください。
@@ -135,7 +73,7 @@
       <h2 id="pre">準備知識</h2>
       <h3 id="what">Command Line Tools for Xcode とは？</h3>
       <p><strong>Command Line Tools for Xcode</strong> は、Appleが提供する開発用ツールのセットです。</p>
-      <p>→ <a href="https://ja.wikipedia.org/wiki/Xcode" target="_blank">Xcode (Wikipedia)</a></p>
+      <p>→ <a href="https://ja.wikipedia.org/wiki/Xcode" target="_blank" rel="noopener noreferrer">Xcode (Wikipedia)</a></p>
       <p>Xcodeはフリーで使えるアプリケーションです。インストール⽅法の概要を以下に⽰します。インストールについては参考となる情報がインターネットに多くありますので、以下の資料で分からない点がありましたら、まずはインターネットで調べてみてください。</p>
 
       <div class="note-box">
@@ -157,7 +95,7 @@
        <h3 id="Clang">Clang</h3>
       <p><strong>Mac</strong> は、Clang/LLVMコンパイラとよばれるものを利用します。</p>
       <p>多くの場合、このコンパイラはすでにインストールされています。</p>
-      <p>確認のため、Finderからアプリケーション -> ユーティリティ -> ターミナル の順で、ターミナルをまず開いてください。</p>
+      <p>確認のため、Finderからアプリケーション -&gt; ユーティリティ -&gt; ターミナル の順で、ターミナルをまず開いてください。</p>
       <p>ターミナル画面で、以下のコマンドを実行します。</p>
       <pre><code>clang --version</code></pre>
       <p>バージョン情報が表示されればインストールされています。<a href="#vscode">次の作業</a>に移ってください。</p>
@@ -171,21 +109,21 @@
       <h2 id="vscode">Visual Studio Code のインストール</h2>
       <p>コードを書くためのエディタには Visual Studio Code を使用します。</p>
       <p>以下の公式サイトからインストールしてください。</p>
-      <p>→ <a href="https://code.visualstudio.com/" target="_blank">公式サイトからインストール</a></p>
+      <p>→ <a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer">公式サイトからインストール</a></p>
       <p>画面通りに進めていけば問題なくインストールできると思いますが、もしやり方がわからない場合は、「VSCode インストール」などとweb検索して、インストール手順を紹介しているサイトを参照してください。</p>
 
       <h2 id="vscode-ja">Visual Studio Code の日本語化</h2>
       <p>VSCodeは英語で全て書かれています。これは、皆さんには少し使いづらいと思います。</p>
       <p>VSCodeは、たくさんの言語に対応していて、日本語化する設定方法を書いておきます。必須ではないですが、やっておいた方が皆さん的に楽だと思います。</p>
       <p>※以下の画像はWindows版VSCodeの画面ですが、Mac版でも同様に日本語化できます。</p>
-      <p>1. VSCodeを起動</p>
-      <p>2. 左側のアイコンメニューから、Extensionsを選択</p>
-      <p>3. 検索ボックスにて、「japanese」と打ち込む</p>
-      <p>4. 「Japanese Language Pack for Visual Studio Code」を選択し、「Install」ボタンをクリック</p>
-      <p>5. 一度VSCodeを閉じ、再度起動させたら反映されている</p>
+      <p class="instruction"><span class="step">1</span>VSCodeを起動</p>
+      <p class="instruction"><span class="step">2</span>左側のアイコンメニューから、Extensionsを選択</p>
+      <p class="instruction"><span class="step">3</span>検索ボックスにて、「japanese」と打ち込む</p>
+      <p class="instruction"><span class="step">4</span>「Japanese Language Pack for Visual Studio Code」を選択し、「Install」ボタンをクリック</p>
+      <p class="instruction"><span class="step">5</span>一度VSCodeを閉じ、再度起動させたら反映されている</p>
       <div class="image-container">
-        <img src="images/VS_1.jpg" style="width: 1000px;" alt="開発環境のスクリーンショット">
-        <p class="image-caption">図1. VS Codeの日本語化</p>
+        <a href="images/VS_1.jpg" class="zoom" aria-label="図1. VS Codeの日本語化を拡大"><img src="images/VS_1.jpg" alt="図1. VS Codeの日本語化" width="4219" height="2475" loading="lazy" decoding="async">
+        </a><p class="image-caption">図1. VS Codeの日本語化</p>
       </div>  
 
       <h2 id="vscode-assist">Visual Studio Code のAI・Suggestion機能の無効化</h2>
@@ -194,38 +132,38 @@
       <p>※以下の画像は英語表示のVSCodeで撮影しています。日本語化を行った場合は、画像内の英語表記に対応する日本語の項目を選択してください。</p>
 
       <h3>AI機能をオフにする</h3>
-      <p>1. VSCodeの画面左下にある歯車マークをクリックし、「設定」を選択します。</p>
+      <p class="instruction"><span class="step">1</span>VSCodeの画面左下にある歯車マークをクリックし、「設定」を選択します。</p>
       <div class="image-container">
-        <img src="images/vs_ai1_mac.png" style="width: 500px;" alt="VS Codeの設定を開く画面">
-        <p class="image-caption">図2. VS Codeの設定画面を開く</p>
+        <a href="images/vs_ai1_mac.png" class="zoom" aria-label="図2. VS Codeの設定画面を開くを拡大"><img src="images/vs_ai1_mac.png" alt="図2. VS Codeの設定画面を開く" width="1572" height="1695" loading="lazy" decoding="async">
+        </a><p class="image-caption">図2. VS Codeの設定画面を開く</p>
       </div>
 
-      <p>2. 設定画面上部の検索ボックスに「disable ai」と入力します。「Chat: Disable AI Features」が表示されたら、左側のチェックボックスをクリックして、<strong>チェックを入れてください。</strong></p>
+      <p class="instruction"><span class="step">2</span>設定画面上部の検索ボックスに「disable ai」と入力します。「Chat: Disable AI Features」が表示されたら、左側のチェックボックスをクリックして、<strong>チェックを入れてください。</strong></p>
       <div class="image-container">
-        <img src="images/vs_ai2_mac.png" style="width: 1000px;" alt="Chat Disable AI Featuresの設定画面">
-        <p class="image-caption">図3. AI機能の無効化</p>
+        <a href="images/vs_ai2_mac.png" class="zoom" aria-label="図3. AI機能の無効化を拡大"><img src="images/vs_ai2_mac.png" alt="図3. AI機能の無効化" width="4400" height="979" loading="lazy" decoding="async">
+        </a><p class="image-caption">図3. AI機能の無効化</p>
       </div>
 
       <h3>Suggestion機能をオフにする</h3>
-      <p>3. 続いて、設定画面上部の検索ボックスに「quick suggestion」と入力します。「Editor: Quick Suggestions」が表示されたら、「settings.json で編集」をクリックします。</p>
+      <p class="instruction"><span class="step">3</span>続いて、設定画面上部の検索ボックスに「quick suggestion」と入力します。「Editor: Quick Suggestions」が表示されたら、「settings.json で編集」をクリックします。</p>
       <div class="image-container">
-        <img src="images/vs_ai3_mac.png" style="width: 1000px;" alt="Quick Suggestionsの設定画面">
-        <p class="image-caption">図4. Quick Suggestionsの設定</p>
+        <a href="images/vs_ai3_mac.png" class="zoom" aria-label="図4. Quick Suggestionsの設定を拡大"><img src="images/vs_ai3_mac.png" alt="図4. Quick Suggestionsの設定" width="4400" height="1099" loading="lazy" decoding="async">
+        </a><p class="image-caption">図4. Quick Suggestionsの設定</p>
       </div>
 
-      <p>4. settings.jsonが開いたら、「editor.quickSuggestions」の中にある「other」、「comments」、「strings」の3項目を、すべて「off」に変更します。
+      <p class="instruction"><span class="step">4</span>settings.jsonが開いたら、「editor.quickSuggestions」の中にある「other」、「comments」、「strings」の3項目を、すべて「off」に変更します。
         (すでに"off"になっているものはそのままで大丈夫です。)
       </p>
 
       <div class="image-container">
-        <img src="images/vs_ai4_mac.png" style="width: 1000px;" alt="settings.jsonでQuick Suggestionsをoffにする画面">
-        <p class="image-caption">図5. Quick Suggestionsをすべてoffに設定</p>
+        <a href="images/vs_ai4_mac.png" class="zoom" aria-label="図5. Quick Suggestionsをすべてoffに設定を拡大"><img src="images/vs_ai4_mac.png" alt="図5. Quick Suggestionsをすべてoffに設定" width="4400" height="2389" loading="lazy" decoding="async">
+        </a><p class="image-caption">図5. Quick Suggestionsをすべてoffに設定</p>
       </div>
 
-      <p>5. 設定が終わったらsettings.jsonを閉じます。保存するか確認する画面が表示された場合は、「保存」をクリックしてください。</p>
+      <p class="instruction"><span class="step">5</span>設定が終わったらsettings.jsonを閉じます。保存するか確認する画面が表示された場合は、「保存」をクリックしてください。</p>
       <div class="image-container">
-        <img src="images/vs_ai5_mac.png" style="width: 600px;" alt="settings.jsonの保存確認画面">
-        <p class="image-caption">図6. settings.jsonの変更を保存</p>
+        <a href="images/vs_ai5_mac.png" class="zoom" aria-label="図6. settings.jsonの変更を保存を拡大"><img src="images/vs_ai5_mac.png" alt="図6. settings.jsonの変更を保存" width="1201" height="1403" loading="lazy" decoding="async">
+        </a><p class="image-caption">図6. settings.jsonの変更を保存</p>
       </div>
 
       <p>以上で、AIによるコード補完と、入力中に自動的に表示されるSuggestion機能の設定は完了です。</p>
@@ -247,13 +185,13 @@
       <p>「書類 (Documents)」フォルダに作業用フォルダを作成しましょう。Finderから書類(Documents)を開きます。</p>
       <p>「書類 (Documents)」フォルダ上で右クリック (トラックパッドでは2本指でクリック)し、「新規フォルダ」を選択します。</p>
       <div class="image-container">
-        <img src="images/dousa_1_mac.png" style="width: 1000px;" alt="Macの書類フォルダで新規フォルダを作成する画面">
-        <p class="image-caption">図7. 作業フォルダの作成</p>
+        <a href="images/dousa_1_mac.png" class="zoom" aria-label="図7. 作業フォルダの作成を拡大"><img src="images/dousa_1_mac.png" alt="図7. 作業フォルダの作成" width="4198" height="2003" loading="lazy" decoding="async">
+        </a><p class="image-caption">図7. 作業フォルダの作成</p>
       </div>
       <p>作成したフォルダの名前を「cpro」としましょう。</p>
       <div class="image-container">
-        <img src="images/dousa_2_mac.png" style="width: 1000px;" alt="Macの書類フォルダに作成したcproフォルダ">
-        <p class="image-caption">図8. cproフォルダの作成</p>
+        <a href="images/dousa_2_mac.png" class="zoom" aria-label="図8. cproフォルダの作成を拡大"><img src="images/dousa_2_mac.png" alt="図8. cproフォルダの作成" width="4194" height="1961" loading="lazy" decoding="async">
+        </a><p class="image-caption">図8. cproフォルダの作成</p>
       </div>
       <p>プログラミングの講義で作成するソースファイル (コードのファイル)は、すべてここに保存するように常に心がけましょう。</p>
 
@@ -261,24 +199,24 @@
       <h3>動作確認</h3>
       <p>以下の手順で、まずは.cファイルを作成します。</p>
       <p>※以下の画像は英語表示のVSCodeで撮影しています。日本語化を行った場合は、画像内の英語表記に対応する日本語の項目を選択してください。</p>
-      <p>1. Visual Studio Codeを起動</p>
-      <p>2. 上部メニューバーからFile -> Open Folder...を選択</p>
+      <p class="instruction"><span class="step">1</span>Visual Studio Codeを起動</p>
+      <p class="instruction"><span class="step">2</span>上部メニューバーからFile -&gt; Open Folder...を選択</p>
       <div class="image-container">
-        <img src="images/open1_mac.png" style="width: 600px;" alt="Mac版VS CodeでFileメニューからOpen Folderを選択する画面">
-        <p class="image-caption">図9. VS Codeでフォルダを開く</p>
+        <a href="images/open1_mac.png" class="zoom" aria-label="図9. VS Codeでフォルダを開くを拡大"><img src="images/open1_mac.png" alt="図9. VS Codeでフォルダを開く" width="1798" height="2486" loading="lazy" decoding="async">
+        </a><p class="image-caption">図9. VS Codeでフォルダを開く</p>
       </div>
-      <p>3. 画面が開くので、「書類」フォルダ内に作成した「cpro」フォルダを選択し、「開く」をクリック</p>
+      <p class="instruction"><span class="step">3</span>画面が開くので、「書類」フォルダ内に作成した「cpro」フォルダを選択し、「開く」をクリック</p>
       <div class="image-container">
-        <img src="images/open2_mac.png" style="width: 1000px;" alt="Macでcproフォルダを選択して開く画面">
-        <p class="image-caption">図10. cproフォルダの選択</p>
+        <a href="images/open2_mac.png" class="zoom" aria-label="図10. cproフォルダの選択を拡大"><img src="images/open2_mac.png" alt="図10. cproフォルダの選択" width="3988" height="2025" loading="lazy" decoding="async">
+        </a><p class="image-caption">図10. cproフォルダの選択</p>
       </div>
-      <p>4. 画面が移り変わって、「このフォルダ内のファイルの作成者を信頼しますか？」という画面が出てきたら、「はい、作成者を信頼します」を選択 (出てこなかったらそのまま次へ)</p>
-      <p>5. 左側の「エクスプローラー」で「cpro」を右クリック (トラックパッドでは2本指でクリック)し、「New File...」を選択</p>
+      <p class="instruction"><span class="step">4</span>画面が移り変わって、「このフォルダ内のファイルの作成者を信頼しますか？」という画面が出てきたら、「はい、作成者を信頼します」を選択 (出てこなかったらそのまま次へ)</p>
+      <p class="instruction"><span class="step">5</span>左側の「エクスプローラー」で「cpro」を右クリック (トラックパッドでは2本指でクリック)し、「New File...」を選択</p>
       <div class="image-container">
-        <img src="images/test1_mac.png" style="width: 500px;" alt="Mac版VS Codeのエクスプローラーから新しいファイルを作成する画面">
-        <p class="image-caption">図11. 新しいファイルの作成</p>
+        <a href="images/test1_mac.png" class="zoom" aria-label="図11. 新しいファイルの作成を拡大"><img src="images/test1_mac.png" alt="図11. 新しいファイルの作成" width="1353" height="2475" loading="lazy" decoding="async">
+        </a><p class="image-caption">図11. 新しいファイルの作成</p>
       </div>
-      <p>6. 「test.c」という名前でファイルを作成</p>
+      <p class="instruction"><span class="step">6</span>「test.c」という名前でファイルを作成</p>
       
       <p>test.cのファイルを作成したら，以下のプログラムを入力</p>
 <pre><code class="language-c">#include &lt;stdio.h&gt;
@@ -289,23 +227,23 @@ int main(void){
 </code></pre>
 
     <div class="image-container">
-      <img src="images/test2_mac.png" style="width: 1000px;" alt="Mac版VS Codeでtest.cにプログラムを入力した画面">
-      <p class="image-caption">図12. test.cへのプログラム入力</p>
+      <a href="images/test2_mac.png" class="zoom" aria-label="図12. test.cへのプログラム入力を拡大"><img src="images/test2_mac.png" alt="図12. test.cへのプログラム入力" width="4400" height="1157" loading="lazy" decoding="async">
+      </a><p class="image-caption">図12. test.cへのプログラム入力</p>
     </div>  
 
     
-    <p>プログラムの入力が終わったら、上部メニューバーからファイル -> 保存を選択し、保存してください。これをしないとプログラムが動きません。</p>
+    <p>プログラムの入力が終わったら、上部メニューバーからファイル -&gt; 保存を選択し、保存してください。これをしないとプログラムが動きません。</p>
     <div class="image-container">
-      <img src="images/test3_mac.png" style="width: 700px;" alt="Mac版VS Codeでtest.cを保存する画面">
-      <p class="image-caption">図13. test.cの保存</p>
+      <a href="images/test3_mac.png" class="zoom" aria-label="図13. test.cの保存を拡大"><img src="images/test3_mac.png" alt="図13. test.cの保存" width="1932" height="2486" loading="lazy" decoding="async">
+      </a><p class="image-caption">図13. test.cの保存</p>
     </div>
     
     <h3>コンパイル</h3>
     <p>VS Codeのターミナルを使って、作成したプログラムをコンパイルします。ここからは、画面下の方にあるターミナルの画面に入力していきます。
-      もしもターミナルが表示されていない人は、上部メニューバーからターミナル -> 新しいターミナルを選択すると、VS Codeのターミナルが開きます。</p>
+      もしもターミナルが表示されていない人は、上部メニューバーからターミナル -&gt; 新しいターミナルを選択すると、VS Codeのターミナルが開きます。</p>
     <div class="image-container">
-      <img src="images/terminal1_mac.png" style="width: 1000px;" alt="Mac版VS Codeのターミナル画面">
-      <p class="image-caption">図14. VS Codeのターミナル</p>
+      <a href="images/terminal1_mac.png" class="zoom" aria-label="図14. VS Codeのターミナルを拡大"><img src="images/terminal1_mac.png" alt="図14. VS Codeのターミナル" width="4400" height="2447" loading="lazy" decoding="async">
+      </a><p class="image-caption">図14. VS Codeのターミナル</p>
     </div>
     <p>ターミナルが開いたら、以下のコマンドを入力してください。</p>
     <pre><code>gcc test.c -o test.exe -lm -ansi -pedantic -Wall</code></pre>
@@ -317,79 +255,14 @@ int main(void){
 
     <p>ターミナルにHello, World!と表示されれば、プログラムが正常に実行されています。</p>
     <div class="image-container">
-      <img src="images/test4_mac.png" style="width: 1000px;" alt="Mac版VS Codeのターミナルでプログラムをコンパイルして実行した画面">
-      <p class="image-caption">図15. コンパイルとプログラムの実行結果</p>
+      <a href="images/test4_mac.png" class="zoom" aria-label="図15. コンパイルとプログラムの実行結果を拡大"><img src="images/test4_mac.png" alt="図15. コンパイルとプログラムの実行結果" width="3566" height="829" loading="lazy" decoding="async">
+      </a><p class="image-caption">図15. コンパイルとプログラムの実行結果</p>
     </div>
 
     <p>環境構築のセットアップは以上となります。お疲れさまでした。</p>
 
 
-    </main>
-
-    <aside class="sidebar-right">
-      <h3>Contents</h3>
-      <ul>
-        <li><a href="#env-title">環境構築</a></li>
-        <li><a href="#toc">目次</a></li>
-        <li><a href="#pre">準備知識</a></li>
-        <li><a href="#what">Command Line Tools for Xcode とは？</a></li>
-        <li><a href="#mac">コンパイラインストール</a></li>
-        <li><a href="#vscode">Visual Studio Code のインストール</a></li>
-        <li><a href="#vscode-ja">Visual Studio Code の日本語化</a></li>
-        <li><a href="#vscode-assist">AI・Suggestion機能の無効化</a></li>
-        <li><a href="#first-program">動作確認</a></li>
-      </ul>
-    </aside>
-
-  </div>
-  <script src="site.js"></script>
-
-
-  <div class="image-lightbox" id="image-lightbox" aria-hidden="true">
-    <button type="button" class="image-lightbox-close" id="image-lightbox-close" aria-label="拡大画像を閉じる">&times;</button>
-    <img id="image-lightbox-img" src="" alt="">
-  </div>
-
-  <script>
-    (function () {
-      const lightbox = document.getElementById('image-lightbox');
-      const lightboxImg = document.getElementById('image-lightbox-img');
-      const closeButton = document.getElementById('image-lightbox-close');
-      const images = document.querySelectorAll('.image-container img');
-
-      function openLightbox(img) {
-        lightboxImg.src = img.src;
-        lightboxImg.alt = img.alt || '';
-        lightbox.classList.add('is-open');
-        lightbox.setAttribute('aria-hidden', 'false');
-      }
-
-      function closeLightbox() {
-        lightbox.classList.remove('is-open');
-        lightbox.setAttribute('aria-hidden', 'true');
-        lightboxImg.src = '';
-      }
-
-      images.forEach(function (img) {
-        img.addEventListener('click', function () {
-          openLightbox(img);
-        });
-      });
-
-      closeButton.addEventListener('click', closeLightbox);
-
-      lightbox.addEventListener('click', function (event) {
-        if (event.target === lightbox || event.target === lightboxImg) {
-          closeLightbox();
-        }
-      });
-
-      document.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape' && lightbox.classList.contains('is-open')) {
-          closeLightbox();
-        }
-      });
-    })();
-  </script>
-</body>
-</html>
+    </article></div></div>
+ <dialog aria-label="画像を拡大表示"><button aria-label="閉じる"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button><img alt=""></dialog></main>
+<footer><div class="wrap bottom"><span>© Takaki KAWAMOTO</span><a href="#top">ページ上部へ<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></div></footer>
+</body></html>

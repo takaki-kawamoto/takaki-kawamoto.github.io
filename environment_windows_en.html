@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows setup | Takaki KAWAMOTO, Okayama University</title>
+<link rel="icon" href="images/favicon.ico?v=blue-stack-1">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png?v=blue-stack-1">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png?v=blue-stack-1">
+<link rel="icon" type="image/svg+xml" sizes="any" href="images/favicon.svg?v=blue-stack-1">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png?v=blue-stack-1">
+<link rel="stylesheet" href="style.css"><script defer src="site.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPN1RK7SLD"></script><script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CPN1RK7SLD');
+</script>
+<link rel="alternate" hreflang="en" href="environment_windows_en.html"><link rel="alternate" hreflang="ja" href="environment_windows.html"></head><body id="top"><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="index.html"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path fill="#1548c7" d="M1 11 18 1l17 10-17 10Z"/><path fill="#4d84ff" d="m1 18 5-3 12 7 12-7 5 3-17 10Z"/><path fill="#163171" d="m1 25 5-3 12 7 12-7 5 3-17 10Z"/></svg>Takaki KAWAMOTO</a>
+<nav id="nav" aria-label="Main"><a href="index.html">Profile</a><a href="teaching_en.html">Teaching</a></nav><div class="language"><a lang="en" hreflang="en" href="environment_windows_en.html" aria-current="true">EN</a><span>/</span><a lang="ja" hreflang="ja" href="environment_windows.html">日本語</a></div>
+<button class="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div></header>
+<main id="main"><div class="banner"><svg class="voronoi" viewBox="0 0 960 320" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polygon points="26.2,27.3 -63.0,-329.6 -997.6,200.0 -726.7,298.4 -23.3,131.0" fill="#142338" stroke="#142338" stroke-width="1"/><polygon points="-23.3,131.0 -726.7,298.4 -41.3,664.9 59.8,232.0" fill="#142338" stroke="#142338" stroke-width="1"/><polygon points="26.2,27.3 163.8,80.4 158.2,188.0 59.8,232.0 -23.3,131.0" fill="#142338" stroke="#142338" stroke-width="1"/><polygon points="26.2,27.3 -63.0,-329.6 346.7,-779.5 337.0,-551.8 220.2,42.3 163.8,80.4" fill="#162942" stroke="#142338" stroke-width="1"/><polygon points="158.2,188.0 211.4,219.8 293.9,552.0 268.2,941.3 -41.3,664.9 59.8,232.0" fill="#15273d" stroke="#142338" stroke-width="1"/><polygon points="163.8,80.4 220.2,42.3 325.1,114.7 316.5,166.8 211.4,219.8 158.2,188.0" fill="#192e49" stroke="#142338" stroke-width="1"/><polygon points="220.2,42.3 325.1,114.7 408.3,64.8 337.0,-551.8" fill="#1b3455" stroke="#142338" stroke-width="1"/><polygon points="211.4,219.8 293.9,552.0 386.7,258.5 316.5,166.8" fill="#183351" stroke="#142338" stroke-width="1"/><polygon points="325.1,114.7 316.5,166.8 386.7,258.5 488.4,206.9 481.2,105.4 408.3,64.8" fill="#1b4060" stroke="#142338" stroke-width="1"/><polygon points="337.0,-551.8 346.7,-779.5 500.0,-1049.4 585.6,-894.9 595.4,-778.9 547.6,69.1 481.2,105.4 408.3,64.8" fill="#1e4869" stroke="#142338" stroke-width="1"/><polygon points="623.4,642.4 627.8,1080.1 500.0,1279.1 268.2,941.3 293.9,552.0 386.7,258.5 488.4,206.9 540.8,241.9" fill="#204568" stroke="#142338" stroke-width="1"/><polygon points="640.3,97.4 547.6,69.1 481.2,105.4 488.4,206.9 540.8,241.9 662.5,179.5" fill="#22548a" stroke="#142338" stroke-width="1"/><polygon points="723.3,-0.9 595.4,-778.9 547.6,69.1 640.3,97.4" fill="#246296" stroke="#142338" stroke-width="1"/><polygon points="662.5,179.5 540.8,241.9 623.4,642.4 715.6,212.3" fill="#215a76" stroke="#142338" stroke-width="1"/><polygon points="839.3,88.2 778.5,198.7 715.6,212.3 662.5,179.5 640.3,97.4 723.3,-0.9" fill="#226d84" stroke="#142338" stroke-width="1"/><polygon points="778.5,198.7 868.0,290.7 915.3,778.2 627.8,1080.1 623.4,642.4 715.6,212.3" fill="#24589a" stroke="#142338" stroke-width="1"/><polygon points="839.3,88.2 877.8,79.7 1113.8,-264.6 585.6,-894.9 595.4,-778.9 723.3,-0.9" fill="#267884" stroke="#142338" stroke-width="1"/><polygon points="839.3,88.2 877.8,79.7 978.3,183.0 868.0,290.7 778.5,198.7" fill="#236c9f" stroke="#142338" stroke-width="1"/><polygon points="877.8,79.7 1113.8,-264.6 1778.4,200.0 1643.3,267.8 978.3,183.0" fill="#318d98" stroke="#142338" stroke-width="1"/><polygon points="868.0,290.7 915.3,778.2 1643.3,267.8 978.3,183.0" fill="#3059ac" stroke="#142338" stroke-width="1"/><path d="M488.4 206.9L386.7 258.5" stroke="#b3e5ff" opacity="0.24" vector-effect="non-scaling-stroke" fill="none"/><path d="M488.4 206.9L540.8 241.9" stroke="#b3e5ff" opacity="0.29" vector-effect="non-scaling-stroke" fill="none"/><path d="M268.2 941.3L293.9 552.0" stroke="#b3e5ff" opacity="0.17" vector-effect="non-scaling-stroke" fill="none"/><path d="M627.8 1080.1L623.4 642.4" stroke="#b3e5ff" opacity="0.35" vector-effect="non-scaling-stroke" fill="none"/><path d="M293.9 552.0L386.7 258.5" stroke="#b3e5ff" opacity="0.21" vector-effect="non-scaling-stroke" fill="none"/><path d="M540.8 241.9L623.4 642.4" stroke="#b3e5ff" opacity="0.31" vector-effect="non-scaling-stroke" fill="none"/><path d="M1643.3 267.8L978.3 183.0" stroke="#b3e5ff" opacity="0.48" vector-effect="non-scaling-stroke" fill="none"/><path d="M915.3 778.2L868.0 290.7" stroke="#b3e5ff" opacity="0.48" vector-effect="non-scaling-stroke" fill="none"/><path d="M978.3 183.0L868.0 290.7" stroke="#b3e5ff" opacity="0.48" vector-effect="non-scaling-stroke" fill="none"/><path d="M1113.8 -264.6L877.8 79.7" stroke="#b3e5ff" opacity="0.48" vector-effect="non-scaling-stroke" fill="none"/><path d="M978.3 183.0L877.8 79.7" stroke="#b3e5ff" opacity="0.48" vector-effect="non-scaling-stroke" fill="none"/><path d="M715.6 212.3L662.5 179.5" stroke="#b3e5ff" opacity="0.38" vector-effect="non-scaling-stroke" fill="none"/><path d="M715.6 212.3L778.5 198.7" stroke="#b3e5ff" opacity="0.43" vector-effect="non-scaling-stroke" fill="none"/><path d="M778.5 198.7L839.3 88.2" stroke="#b3e5ff" opacity="0.46" vector-effect="non-scaling-stroke" fill="none"/><path d="M662.5 179.5L640.3 97.4" stroke="#b3e5ff" opacity="0.37" vector-effect="non-scaling-stroke" fill="none"/><path d="M640.3 97.4L723.3 -0.9" stroke="#b3e5ff" opacity="0.38" vector-effect="non-scaling-stroke" fill="none"/><path d="M723.3 -0.9L839.3 88.2" stroke="#b3e5ff" opacity="0.44" vector-effect="non-scaling-stroke" fill="none"/><path d="M540.8 241.9L662.5 179.5" stroke="#b3e5ff" opacity="0.34" vector-effect="non-scaling-stroke" fill="none"/><path d="M623.4 642.4L715.6 212.3" stroke="#b3e5ff" opacity="0.40" vector-effect="non-scaling-stroke" fill="none"/><path d="M868.0 290.7L778.5 198.7" stroke="#b3e5ff" opacity="0.47" vector-effect="non-scaling-stroke" fill="none"/><path d="M877.8 79.7L839.3 88.2" stroke="#b3e5ff" opacity="0.48" vector-effect="non-scaling-stroke" fill="none"/><path d="M547.6 69.1L640.3 97.4" stroke="#b3e5ff" opacity="0.33" vector-effect="non-scaling-stroke" fill="none"/><path d="M481.2 105.4L547.6 69.1" stroke="#b3e5ff" opacity="0.30" vector-effect="non-scaling-stroke" fill="none"/><path d="M481.2 105.4L488.4 206.9" stroke="#b3e5ff" opacity="0.27" vector-effect="non-scaling-stroke" fill="none"/><path d="M547.6 69.1L595.4 -778.9" stroke="#b3e5ff" opacity="0.31" vector-effect="non-scaling-stroke" fill="none"/><path d="M595.4 -778.9L723.3 -0.9" stroke="#b3e5ff" opacity="0.41" vector-effect="non-scaling-stroke" fill="none"/><path d="M585.6 -894.9L595.4 -778.9" stroke="#b3e5ff" opacity="0.37" vector-effect="non-scaling-stroke" fill="none"/><path d="M293.9 552.0L211.4 219.8" stroke="#b3e5ff" opacity="0.12" vector-effect="non-scaling-stroke" fill="none"/><path d="M386.7 258.5L316.5 166.8" stroke="#b3e5ff" opacity="0.19" vector-effect="non-scaling-stroke" fill="none"/><path d="M316.5 166.8L211.4 219.8" stroke="#b3e5ff" opacity="0.14" vector-effect="non-scaling-stroke" fill="none"/><path d="M408.3 64.8L325.1 114.7" stroke="#b3e5ff" opacity="0.20" vector-effect="non-scaling-stroke" fill="none"/><path d="M408.3 64.8L337.0 -551.8" stroke="#b3e5ff" opacity="0.22" vector-effect="non-scaling-stroke" fill="none"/><path d="M325.1 114.7L220.2 42.3" stroke="#b3e5ff" opacity="0.15" vector-effect="non-scaling-stroke" fill="none"/><path d="M337.0 -551.8L220.2 42.3" stroke="#b3e5ff" opacity="0.12" vector-effect="non-scaling-stroke" fill="none"/><path d="M481.2 105.4L408.3 64.8" stroke="#b3e5ff" opacity="0.25" vector-effect="non-scaling-stroke" fill="none"/><path d="M316.5 166.8L325.1 114.7" stroke="#b3e5ff" opacity="0.17" vector-effect="non-scaling-stroke" fill="none"/><path d="M346.7 -779.5L337.0 -551.8" stroke="#b3e5ff" opacity="0.17" vector-effect="non-scaling-stroke" fill="none"/><path d="M59.8 232.0L158.2 188.0" stroke="#b3e5ff" opacity="0.05" vector-effect="non-scaling-stroke" fill="none"/><path d="M59.8 232.0L-23.3 131.0" stroke="#b3e5ff" opacity="0.00" vector-effect="non-scaling-stroke" fill="none"/><path d="M158.2 188.0L163.8 80.4" stroke="#b3e5ff" opacity="0.08" vector-effect="non-scaling-stroke" fill="none"/><path d="M163.8 80.4L26.2 27.3" stroke="#b3e5ff" opacity="0.05" vector-effect="non-scaling-stroke" fill="none"/><path d="M-23.3 131.0L26.2 27.3" stroke="#b3e5ff" opacity="0.00" vector-effect="non-scaling-stroke" fill="none"/><path d="M-41.3 664.9L59.8 232.0" stroke="#b3e5ff" opacity="0.02" vector-effect="non-scaling-stroke" fill="none"/><path d="M211.4 219.8L158.2 188.0" stroke="#b3e5ff" opacity="0.10" vector-effect="non-scaling-stroke" fill="none"/><path d="M-726.7 298.4L-23.3 131.0" stroke="#b3e5ff" opacity="0.00" vector-effect="non-scaling-stroke" fill="none"/><path d="M220.2 42.3L163.8 80.4" stroke="#b3e5ff" opacity="0.10" vector-effect="non-scaling-stroke" fill="none"/><path d="M-63.0 -329.6L26.2 27.3" stroke="#b3e5ff" opacity="0.00" vector-effect="non-scaling-stroke" fill="none"/></svg><div class="wrap"><p class="eyebrow">Programming / Setup</p><h1 id="env-title">Windows setup</h1><p>Updated October 5, 2026</p></div></div><div class="wrap"><div class="crumb"><a href="teaching_en.html">Teaching</a> / <a href="programming_en.html">Programming</a> / Windows</div><div class="reading"><details open class="toc"><summary>On this page<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div><a href="#toc">Contents</a><a href="#pre">Background</a><a href="#windows">Install the compiler</a><a href="#vscode">Install VS Code</a><a href="#vscode-ja">Switch VS Code to Japanese</a><a href="#vscode-assist">Disable AI and suggestions in VS Code</a><a href="#first-program">Test your setup</a></div></details>
+ <article>
+      <p class="note-box">
+      <strong class="course-code">These instructions are for Windows.</strong><br>
+      If you use a Mac, follow <a href="environment_mac_en.html">the instructions on this page</a>.
+      </p>
+
+      <p class="note-box">
+      Follow the steps below to set up your own development environment. <strong class="course-code">The first class on Wednesday, October 7 assumes that you have already completed the setup.</strong>
+      </p>
+
+      <p>Before taking the Programming course, you need to set up a C development environment on your computer.</p>
+
+      <p>You will need a <strong>compiler and a text editor</strong>. Use the table below to choose and install the software for your operating system.</p>
+
+      <table class="my-table">
+        <thead>
+          <tr>
+            <th>OS</th>
+            <th>Compiler</th>
+            <th>Editor</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Windows</td>
+            <td>MinGW</td>
+            <td>Visual Studio Code</td>
+          </tr>
+          <tr>
+            <td>Mac</td>
+            <td>Clang/LLVM</td>
+            <td>Visual Studio Code</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>Together, these tools give you a capable programming environment with a clean interface.</p>
+      <p>Setup takes some work, so read the following instructions carefully as you go.</p>
+
+      <h2 id="toc">Contents</h2>
+      <ol>
+        <li><a href="#pre">Background</a></li>
+        <li><a href="#what">What is MinGW?</a></li>
+        <li><a href="#windows">Install the compiler</a></li>
+        <li><a href="#vscode">Install Visual Studio Code</a></li>
+        <li><a href="#vscode-ja">Switch Visual Studio Code to Japanese</a></li>
+        <li><a href="#vscode-assist">Disable AI and suggestions</a></li>
+        <li><a href="#first-program">Test your setup</a></li>
+      </ol>
+
+      <h2 id="pre">Background</h2>
+      <h3 id="what">What is MinGW?</h3>
+      <p><strong>MinGW</strong> is a free tool for compiling C programs on Windows.</p>
+      <p>→ <a href="https://ja.wikipedia.org/wiki/MinGW" target="_blank" rel="noopener noreferrer">MinGW (Wikipedia)</a></p>
+      <p>MinGW is free to use. The installation process is outlined below. Many online resources cover installation, so if anything is unclear, try searching online first.</p>
+
+      <div class="note-box">
+        <strong>Setup overview</strong>
+        <p>Complete these five steps in order.</p>
+        <p>
+          ① Install the compiler (MinGW)<br>
+          ② Install Visual Studio Code<br>
+          ③ Switch Visual Studio Code to Japanese (optional)<br>
+          ④ Disable AI and suggestions<br>
+          ⑤ Test your setup
+        </p>
+        <p><strong>Once you finish all five steps, setup is complete.</strong></p>
+      </div>
+
+       <h2 id="windows">Install the compiler</h2>
+       <h3 id="mingw">Install MinGW</h3>
+      <p><strong>Follow these steps to install MinGW, the compiler used on Windows.</strong></p>
+      <p class="instruction"><span class="step">1</span>To download MinGW-w64, first visit the site below.</p>
+      <p><a href="https://www.mingw-w64.org" target="_blank" rel="noopener noreferrer">https://www.mingw-w64.org</a></p>
+
+
+      <p class="instruction"><span class="step">2</span>In the left sidebar, select Downloads → Pre-built Toolchains.</p>
+      <div class="image-container">
+        <a href="images/mingw_1.jpg" class="zoom" aria-label="Enlarge Figure 1. MinGW setup"><img src="images/mingw_1.jpg" alt="Figure 1. MinGW setup" width="1024" height="1526" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 1. MinGW setup</p>
+      </div>
+      <p class="instruction"><span class="step">3</span>Scroll down a little and click “MinGW-W64-builds”.</p>
+      <p class="instruction"><span class="step">4</span>On the page that opens, click “Installation: GitHub”.</p>
+      <div class="image-container">
+        <a href="images/mingw_2.jpg" class="zoom" aria-label="Enlarge Figure 2. MinGW setup"><img src="images/mingw_2.jpg" alt="Figure 2. MinGW setup" width="3160" height="1492" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 2. MinGW setup</p>
+      </div>      
+      <p class="instruction"><span class="step">5</span>In the Assets section of the next page, check the filenames carefully. Click the file named “<span style="color: red;">x86_64</span>-16.2.0-release-<span style="color: red;">posix</span>-seh-<span style="color: red;">ucrt</span>-rt_v14-rev1.7z” to download it. The version number is 16.2.0. The remaining steps are the same if the version differs.
+        <br>Be careful to select the correct file. Other files will not work.
+      </p>
+      <div class="image-container">
+        <a href="images/git_dl.jpg" class="zoom" aria-label="Enlarge Figure 3. MinGW-w64 download file"><img src="images/git_dl.jpg" alt="Figure 3. MinGW-w64 download file" width="3098" height="1823" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 3. MinGW-w64 download file</p>
+      </div>
+      <p class="instruction"><span class="step">6</span>In your Downloads folder, right-click the downloaded file and select “Extract All”.</p>
+      <div class="image-container">
+        <a href="images/deploy1.jpg" class="zoom" aria-label="Enlarge Figure 4. Extracting the archive"><img src="images/deploy1.jpg" alt="Figure 4. Extracting the archive" width="4376" height="1654" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 4. Extracting the archive</p>
+      </div>
+      <p class="instruction"><span class="step">7</span>When prompted to select a destination and extract the files, enter “C:\” as the destination and click “Extract”.</p>
+      <div class="image-container">
+        <a href="images/deploy2.jpg" class="zoom" aria-label="Enlarge Figure 5. Selecting the destination"><img src="images/deploy2.jpg" alt="Figure 5. Selecting the destination" width="3919" height="1966" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 5. Selecting the destination</p>
+      </div>
+      <p class="instruction"><span class="step">8</span>This creates a folder called “mingw64” at the root of drive C. Check that the folder appears there as shown below.</p>
+      <div class="image-container">
+        <a href="images/mingw_save.jpg" class="zoom" aria-label="Enlarge Figure 6. The mingw64 folder at the root of drive C"><img src="images/mingw_save.jpg" alt="Figure 6. The mingw64 folder at the root of drive C" width="4394" height="1475" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 6. The mingw64 folder at the root of drive C</p>
+      </div>
+      <h3>Set up environment variables</h3>
+      <p>Next, configure the environment variables needed to run C programs from Visual Studio Code.</p>
+      <p class="instruction"><span class="step">1</span>Search for “system environment variables” in Windows and select “Edit the system environment variables”.</p>
+      <div class="image-container">
+        <a href="images/sys_query.jpg" class="zoom" aria-label="Enlarge Figure 7. Searching for system environment variables"><img src="images/sys_query.jpg" alt="Figure 7. Searching for system environment variables" width="2354" height="2475" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 7. Searching for system environment variables</p>
+      </div>
+      <p class="instruction"><span class="step">2</span>Click “Environment Variables” at the bottom right of the window.</p>
+      <div class="image-container">
+        <a href="images/mingw_5.jpg" class="zoom" aria-label="Enlarge Figure 8. MinGW setup"><img src="images/mingw_5.jpg" alt="Figure 8. MinGW setup" width="1634" height="1801" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 8. MinGW setup</p>
+      </div>        
+      <p class="instruction"><span class="step">3</span>The window shows user variables and system variables. Under System variables, select “Path” and click “Edit”.</p>
+      <div class="image-container">
+        <a href="images/sys_edit.jpg" class="zoom" aria-label="Enlarge Figure 9. Editing the system Path"><img src="images/sys_edit.jpg" alt="Figure 9. Editing the system Path" width="2098" height="1991" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 9. Editing the system Path</p>
+      </div>
+      <p class="instruction"><span class="step">4</span>You should see a window like the one below.</p>
+      <p>Click “New”, copy and paste the following text into the new entry, then click “OK”.</p>
+      <pre><code>C:\mingw64\bin</code></pre>
+      <div class="image-container">
+        <a href="images/mingw_6.jpg" class="zoom" aria-label="Enlarge Figure 10. MinGW setup"><img src="images/mingw_6.jpg" alt="Figure 10. MinGW setup" width="1790" height="1699" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 10. MinGW setup</p>
+      </div>        
+      
+
+      <h3>Check MinGW</h3>
+      <p>Check that MinGW is installed correctly.</p>
+      <p>Type “cmd” in the Windows search bar and select “Command Prompt”.</p>
+      <div class="image-container">
+        <a href="images/cmd_query.jpg" class="zoom" aria-label="Enlarge Figure 11. Opening Command Prompt"><img src="images/cmd_query.jpg" alt="Figure 11. Opening Command Prompt" width="2960" height="2135" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 11. Opening Command Prompt</p>
+      </div>
+      <p>A black window should appear.</p>
+      <p>Enter and run the following command there.</p>
+      <pre><code>gcc --version</code></pre>
+      <div class="image-container">
+        <a href="images/cmd_gcc.jpg" class="zoom" aria-label="Enlarge Figure 12. Checking the GCC version"><img src="images/cmd_gcc.jpg" alt="Figure 12. Checking the GCC version" width="3866" height="949" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 12. Checking the GCC version</p>
+      </div>
+      <p>If you see version information, the installation and Path settings are correct. Continue to <a href="#vscode">the next step</a>.</p>
+      <p>If you see a message such as “‘gcc’ is not recognized as an internal or external command, operable program or batch file”, installation was unsuccessful. Check for these common mistakes.
+      </p><ol>
+        <li>“<span style="color: red;">x86_64</span>-16.2.0-release-<span style="color: red;">posix</span>-seh-<span style="color: red;">ucrt</span>-rt_v14-rev1.7z” — Did you download a file with a different name?</li>
+        <li>Is the “mingw64” folder at the root of drive C?</li>
+        <li>Is the system Path entry correct and free of typing errors?</li>
+      </ol>
+      <p>If you find a mistake, review the relevant step above carefully.</p>        
+
+
+
+      <h2 id="vscode">Install Visual Studio Code</h2>
+      <p>We will use Visual Studio Code to write code.</p>
+      <p>Install it from the official website below.</p>
+      <p>→ <a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer">Install from the official website</a></p>
+      <p>Follow the on-screen instructions. If you need help, search online for “VSCode installation” and consult a step-by-step guide.</p>
+
+      <h2 id="vscode-ja">Switch Visual Studio Code to Japanese</h2>
+      <p>The VS Code interface is entirely in English, which some of you may find difficult to use.</p>
+      <p>VS Code supports many languages. The following steps switch it to Japanese. This is optional, but it may make the editor easier to use.</p>
+      <p class="instruction"><span class="step">1</span>Open VS Code.</p>
+      <p class="instruction"><span class="step">2</span>Select Extensions from the icons on the left.</p>
+      <p class="instruction"><span class="step">3</span>Type “japanese” in the search box.</p>
+      <p class="instruction"><span class="step">4</span>Select “Japanese Language Pack for Visual Studio Code” and click “Install”.</p>
+      <p class="instruction"><span class="step">5</span>Close and reopen VS Code to apply the change.</p>
+      <div class="image-container">
+        <a href="images/VS_1.jpg" class="zoom" aria-label="Enlarge Figure 13. Switching VS Code to Japanese"><img src="images/VS_1.jpg" alt="Figure 13. Switching VS Code to Japanese" width="4219" height="2475" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 13. Switching VS Code to Japanese</p>
+      </div>  
+
+      <h2 id="vscode-assist">Disable AI and suggestions in Visual Studio Code</h2>
+      <p>VS Code offers AI code completion and displays suggested code as you type.</p>
+      <p>In this course, you will practice thinking through and typing code yourself. Follow the steps below to turn off these features.</p>
+
+      <h3>Turn off AI features</h3>
+      <p class="instruction"><span class="step">1</span>Click the gear in the lower-left corner of VS Code and select “Settings”.</p>
+      <div class="image-container">
+        <a href="images/vs_ai1.jpg" class="zoom" aria-label="Enlarge Figure 14. Opening VS Code settings"><img src="images/vs_ai1.jpg" alt="Figure 14. Opening VS Code settings" width="1249" height="1265" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 14. Opening VS Code settings</p>
+      </div>
+
+      <p class="instruction"><span class="step">2</span>Type “disable ai” in the search box at the top of Settings. When “Chat: Disable AI Features” appears, <strong>select the checkbox on its left.</strong></p>
+      <div class="image-container">
+        <a href="images/vs_ai2.jpg" class="zoom" aria-label="Enlarge Figure 15. Disabling AI features"><img src="images/vs_ai2.jpg" alt="Figure 15. Disabling AI features" width="4400" height="793" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 15. Disabling AI features</p>
+      </div>
+
+      <h3>Turn off suggestions</h3>
+      <p class="instruction"><span class="step">3</span>Type “quick suggestion” in the search box at the top of Settings. Under “Editor: Quick Suggestions”, click “Edit in settings.json”.</p>
+      <div class="image-container">
+        <a href="images/vs_ai3.jpg" class="zoom" aria-label="Enlarge Figure 16. Quick Suggestions settings"><img src="images/vs_ai3.jpg" alt="Figure 16. Quick Suggestions settings" width="4400" height="786" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 16. Quick Suggestions settings</p>
+      </div>
+
+      <p class="instruction"><span class="step">4</span>In settings.json, set “other”, “comments” and “strings” under “editor.quickSuggestions” to “off”. Leave any entries already set to “off” unchanged.
+      </p>
+      
+      <div class="image-container">
+        <a href="images/vs_ai4.jpg" class="zoom" aria-label="Enlarge Figure 17. Turning off all Quick Suggestions"><img src="images/vs_ai4.jpg" alt="Figure 17. Turning off all Quick Suggestions" width="2310" height="996" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 17. Turning off all Quick Suggestions</p>
+      </div>
+
+      <p class="instruction"><span class="step">5</span>Close settings.json. If prompted to save your changes, click “Save”.</p>
+      <div class="image-container">
+        <a href="images/vs_ai5.jpg" class="zoom" aria-label="Enlarge Figure 18. Saving changes to settings.json"><img src="images/vs_ai5.jpg" alt="Figure 18. Saving changes to settings.json" width="1478" height="626" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 18. Saving changes to settings.json</p>
+      </div>
+
+      <p>You have now disabled AI code completion and automatic suggestions while typing.</p>
+
+      <p>Finally, check that you can run your code correctly.</p>
+
+      <h2 id="first-program">Test your setup</h2>
+      <p>With your editor and compiler ready, write your first C program.</p>
+      <p>Since this is your first time, you will need to configure a few things. Follow the instructions below.</p>
+      <h3>Create a working folder</h3>
+      <p>How do you organize the Word and PowerPoint files you use for university assignments?</p>
+      <p>Some of you may leave everything in Downloads or on your desktop.</p>
+      <p>Programming creates many files that you frequently edit or delete. Without a system for organizing your coursework, you may accidentally delete files or lose track of them.
+      </p>
+      <p>Start by creating a working folder for programming.</p>
+
+      <p>Create the folder in Documents. Open File Explorer and select Documents on the left.</p>
+      <p>In Documents, click “New” at the top left, select “Folder” and name it “cpro”.</p>
+      <div class="image-container">
+        <a href="images/dousa_1.jpg" class="zoom" aria-label="Enlarge Figure 19. Creating a working folder (1)"><img src="images/dousa_1.jpg" alt="Figure 19. Creating a working folder (1)" width="3807" height="2475" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 19. Creating a working folder (1)</p>
+      </div>  
+      <div class="image-container">
+        <a href="images/dousa_2.jpg" class="zoom" aria-label="Enlarge Figure 20. Creating a working folder (2)"><img src="images/dousa_2.jpg" alt="Figure 20. Creating a working folder (2)" width="3828" height="2475" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 20. Creating a working folder (2)</p>
+      </div>  
+
+      <p>Make a habit of saving all source files (code files) for this course in this folder.</p>
+
+
+
+      <h3>Test your setup</h3>
+      <p>First, follow these steps to create a .c file.</p>
+      <p class="instruction"><span class="step">1</span>Open Visual Studio Code.</p>
+      <p class="instruction"><span class="step">2</span>From the top menu, select File → Open Folder.</p>
+      <div class="image-container">
+        <a href="images/open1.jpg" class="zoom" aria-label="Enlarge Figure 21. Opening a folder in VS Code"><img src="images/open1.jpg" alt="Figure 21. Opening a folder in VS Code" width="1262" height="2226" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 21. Opening a folder in VS Code</p>
+      </div>
+      <p class="instruction"><span class="step">3</span>In the window that opens, click the “cpro” folder in Documents and click “Select Folder”.</p>
+      <div class="image-container">
+        <a href="images/open2.jpg" class="zoom" aria-label="Enlarge Figure 22. Selecting the cpro folder"><img src="images/open2.jpg" alt="Figure 22. Selecting the cpro folder" width="3224" height="1519" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 22. Selecting the cpro folder</p>
+      </div>
+      <p class="instruction"><span class="step">4</span>If you see “Do you trust the authors of the files in this folder?”, select “Yes, I trust the authors”. Otherwise, continue to the next step.</p>
+      <p class="instruction"><span class="step">5</span>In Explorer on the left, right-click the working folder and select “New File...”.</p>
+      <div class="image-container">
+        <a href="images/test1.jpg" class="zoom" aria-label="Enlarge Figure 23. Creating a new file"><img src="images/test1.jpg" alt="Figure 23. Creating a new file" width="1667" height="2045" loading="lazy" decoding="async">
+        </a><p class="image-caption">Figure 23. Creating a new file</p>
+      </div>  
+      <p class="instruction"><span class="step">6</span>Name the file “test.c”.</p>
+      
+      <p>Enter the following program in test.c.</p>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main(void){
+    printf("Hello, World!\n");
+    return 0;
+}
+</code></pre>
+
+    <div class="image-container">
+      <a href="images/test2.jpg" class="zoom" aria-label="Enlarge Figure 24. Entering the program in test.c"><img src="images/test2.jpg" alt="Figure 24. Entering the program in test.c" width="2957" height="1623" loading="lazy" decoding="async">
+      </a><p class="image-caption">Figure 24. Entering the program in test.c</p>
+    </div>  
+
+    
+    <p>After entering the program, select File → Save from the top menu. The program will not run unless you save it.</p>
+    <div class="image-container">
+      <a href="images/test3.jpg" class="zoom" aria-label="Enlarge Figure 25. Saving test.c"><img src="images/test3.jpg" alt="Figure 25. Saving test.c" width="1293" height="2270" loading="lazy" decoding="async">
+      </a><p class="image-caption">Figure 25. Saving test.c</p>
+    </div>  
+    
+    <h3>Compile the program</h3>
+    <p>Compile the program in the VS Code terminal. Select Terminal → New Terminal from the top menu to open it.</p>
+    <div class="image-container">
+      <a href="images/terminal1.jpg" class="zoom" aria-label="Enlarge Figure 26. The VS Code terminal"><img src="images/terminal1.jpg" alt="Figure 26. The VS Code terminal" width="4016" height="2115" loading="lazy" decoding="async">
+      </a><p class="image-caption">Figure 26. The VS Code terminal</p>
+    </div>  
+    <p>Once the terminal opens, enter the following command.</p>
+    <pre><code>gcc test.c -o test.exe -lm -ansi -pedantic -Wall</code></pre>
+
+    <h3>Run the program</h3>
+    <p>If compilation succeeds, an executable called test.exe appears in your working folder. Enter the following command in the terminal to run the program.</p>
+    <pre><code>.\test.exe</code></pre>
+
+    <p>If the terminal displays Hello, World!, the program ran successfully.</p>
+    <div class="image-container">
+      <a href="images/test4.jpg" class="zoom" aria-label="Enlarge Figure 27. Compilation and program output"><img src="images/test4.jpg" alt="Figure 27. Compilation and program output" width="2833" height="623" loading="lazy" decoding="async">
+      </a><p class="image-caption">Figure 27. Compilation and program output</p>
+    </div>  
+
+    <p>Setup is complete. Well done!</p>
+
+
+    </article></div></div>
+ <dialog aria-label="Enlarge image"><button aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button><img alt=""></dialog></main>
+<footer><div class="wrap bottom"><span>© Takaki KAWAMOTO</span><a href="#top">Back to top<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></div></footer>
+</body></html>

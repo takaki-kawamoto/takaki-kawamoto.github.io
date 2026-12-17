@@ -1,110 +1,84 @@
-(() => {
-  /* =========================
-     Left menu active by URL
-  ========================= */
-  const leftNav = document.querySelector(".sidebar-left");
-  if (leftNav) {
-    const links = Array.from(leftNav.querySelectorAll("a[href]"));
-    const normalizePath = (pathname) => pathname.replace(/\/$/, "/index.html");
-    const currentPath = normalizePath(new URL(window.location.href).pathname);
-
-    links.forEach((a) => {
-      a.classList.remove("active");
-      a.removeAttribute("aria-current");
-    });
-
-    for (const a of links) {
-      const url = new URL(a.getAttribute("href"), window.location.href);
-      const linkPath = normalizePath(url.pathname);
-      if (linkPath === currentPath) {
-        a.classList.add("active");
-        a.setAttribute("aria-current", "page");
-        break;
+document.documentElement.classList.add("js");
+document.addEventListener('DOMContentLoaded', () => {
+  const $ = s => document.querySelector(s);
+  const en = document.documentElement.lang === 'en';
+  const nav = $('#nav'), menu = $('.menu'), toc = $('.toc');
+  const small = matchMedia('(max-width:940px)');
+  function toggle(open) {
+    nav.classList.toggle('open',open);
+    menu.setAttribute('aria-expanded',String(open));
+  }
+  menu.onclick=()=>{toggle(!nav.classList.contains('open'));if(toc)toc.open=false;if(nav.classList.contains('open'))nav.querySelector('a').focus()};
+  document.addEventListener('click', e=>{
+    if(!menu.contains(e.target))toggle(false);
+    if(toc && small.matches && (!toc.contains(e.target)|| e.target.closest('a')))toc.open=false;
+  });
+  document.addEventListener('keydown',e=>{
+    if(e.key!=='Escape')return;
+    if(nav.classList.contains('open')){toggle(false);menu.focus()}
+    else if(toc && small.matches && toc.open){toc.open=false;toc.querySelector('summary').focus()}
+  });
+  const counterpart=document.querySelector('.language a:not([aria-current])');
+  if(counterpart){
+    const base=counterpart.getAttribute('href');
+    const sync=()=>{
+      const key=location.hash.slice(1);
+      counterpart.setAttribute('href',base+(key && document.getElementById(key) && !['research','home','main-title'].includes(key)?'#'+key:''));
+    };
+    sync();window.addEventListener('hashchange',sync);
+  }
+  function resize(){toggle(false);if(toc)toc.open=!small.matches}
+  resize();small.addEventListener('change',resize);
+  if(toc){
+    const items=[...toc.querySelectorAll('a')].map(a=>[a,$(a.hash)]).filter(v=>v[1]);
+    let last;
+    function watch(){
+      const active=items.filter(([,h])=>h.getBoundingClientRect().top<=165).pop();
+      const current=window.innerHeight+scrollY>=document.documentElement.scrollHeight-3 ? items[items.length-1]?.[0] : active?.[0];
+      if(current===last)return;
+      last?.removeAttribute('aria-current');last=current;
+      if(!current)return;
+      current.setAttribute('aria-current','location');
+      if(toc.open&&!small.matches){
+        const y=current.offsetTop-toc.scrollTop;
+        if(y<0||y+current.offsetHeight>toc.clientHeight)toc.scrollTop=current.offsetTop-toc.clientHeight*.45;
       }
     }
+    window.addEventListener('scroll',watch,{passive:true});watch();
   }
-
-  /* =========================
-     Right TOC scrollspy
-  ========================= */
-  const toc = document.querySelector(".sidebar-right");
-  if (toc) {
-    const tocLinks = Array.from(toc.querySelectorAll('a[href^="#"]'));
-    const idToLink = new Map();
-    tocLinks.forEach((a) => {
-      const id = decodeURIComponent(a.getAttribute("href").slice(1));
-      idToLink.set(id, a);
+  const toast=document.createElement('div');toast.className='toast';toast.setAttribute('role','status');document.body.append(toast);
+  let timeout;
+  async function copy(value){
+    let ok=false;
+    try{await navigator.clipboard.writeText(value);ok=true}
+    catch{
+      const prev=document.activeElement;
+      const area=document.createElement('textarea');
+      area.style.cssText='position:fixed;top:0;opacity:0';document.body.append(area);area.value=value;area.select();
+      try{ok=document.execCommand('copy')}catch{}
+      area.remove();prev.focus({preventScroll:true});
+    }
+    if(!ok){window.prompt(en?'Copy the text below':'以下をコピーしてください',value);return}
+    toast.textContent=en?'Copied to clipboard':'コピーしました';clearTimeout(timeout);timeout=setTimeout(()=>toast.textContent='',2000);
+  }
+  const email=$('[data-email]');
+  if(email){email.hidden=false;email.onclick=()=>copy($('#email').textContent.replace('◎','@'))}
+  document.querySelectorAll('pre code').forEach(code=>{
+    const b=document.createElement('button');b.textContent=en?'Copy':'コピー';b.setAttribute('aria-label',en?'Copy code':'コードをコピー');b.onclick=()=>copy(code.textContent.trim());code.parentNode.prepend(b);
+  });
+  const modal=$('dialog');
+  if(modal && modal.showModal){
+    const photo=modal.querySelector('img');
+    document.querySelectorAll('.zoom').forEach(anchor=>anchor.onclick=e=>{
+      if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+      e.preventDefault();photo.src=anchor.href;photo.alt=anchor.querySelector('img').alt;
+      modal.showModal();
     });
-
-    const sections = Array.from(idToLink.keys())
-      .map((id) => document.getElementById(id))
-      .filter(Boolean);
-
-    const setActive = (id) => {
-      tocLinks.forEach((a) => {
-        a.classList.remove("active-toc");
-        a.removeAttribute("aria-current");
-      });
-      const a = idToLink.get(id);
-      if (a) {
-        a.classList.add("active-toc");
-        a.setAttribute("aria-current", "true");
-      }
+    photo.onclick=e=>{
+      const r=photo.getBoundingClientRect(),x=(e.clientX-r.x)/r.width,y=(e.clientY-r.y)/r.height;
+      if(modal.classList.toggle('full'))modal.scrollTo(x*photo.width-innerWidth/2,y*photo.height-innerHeight/2);
     };
-
-    let lastActiveId = null;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-        if (visible.length === 0) return;
-
-        const id = visible[0].target.id;
-        if (!id || id === lastActiveId) return;
-        lastActiveId = id;
-        setActive(id);
-      },
-      { root: null, rootMargin: "-92px 0px -65% 0px", threshold: 0.01 }
-    );
-
-    sections.forEach((sec) => observer.observe(sec));
-
-    tocLinks.forEach((a) => {
-      a.addEventListener("click", () => {
-        const id = decodeURIComponent(a.getAttribute("href").slice(1));
-        if (idToLink.has(id)) setActive(id);
-      });
-    });
-
-    if (sections[0]) setActive(sections[0].id);
+    modal.onclick=e=>{if(e.target===modal||e.target.closest('button'))modal.close()};
+    modal.onclose=()=>{modal.classList.remove('full');photo.removeAttribute('src')};
   }
-
-  /* =========================
-     Copy Email button
-  ========================= */
-  const btn = document.getElementById("copy-email");
-  const emailEl = document.getElementById("email-text");
-
-  if (btn && emailEl) {
-    btn.addEventListener("click", async () => {
-      const raw = emailEl.textContent.trim();
-      const email = raw.replace("◎", "@");
-      try {
-        await navigator.clipboard.writeText(email);
-        btn.textContent = "Copied!";
-        setTimeout(() => { btn.textContent = "Copy Email"; }, 900);
-      } catch (e) {
-        /* fallback */
-        const ta = document.createElement("textarea");
-        ta.value = email;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand("copy");
-        document.body.removeChild(ta);
-        btn.textContent = "Copied!";
-        setTimeout(() => { btn.textContent = "Copy Email"; }, 900);
-      }
-    });
-  }
-})();
+});
